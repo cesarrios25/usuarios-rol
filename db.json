@@ -1,0 +1,121 @@
+{
+  "users": [
+    {
+      "id": "cd9d",
+      "name": "juan",
+      "email": "juan@juan.com",
+      "password": "12345",
+      "role": "user"
+    },
+    {
+      "id": "cd9l",
+      "name": "pedro",
+      "email": "admin@admin.com",
+      "password": "12345",
+      "role": "admin"
+    },
+    {
+      "id": "b6b4",
+      "name": "carlos",
+      "email": "carlos@carlos.com",
+      "password": "12345",
+      "role": "user"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "title": "javascript",
+      "category": "frontend",
+      "status": "pending",
+      "description": "hacer proyecto con json-server",
+      "priority": "low",
+      "date": "11/10/24",
+      "userId": 1
+    },
+    {
+      "id": "3436",
+      "title": "hols",
+      "category": "",
+      "description": "rergerg",
+      "priority": "baja",
+      "date": "2026-02-02",
+      "userId": "01fc"
+    },
+    {
+      "id": "150d",
+      "title": "efwefwef",
+      "category": "e",
+      "description": "eee",
+      "priority": "baja",
+      "date": "2026-02-05",
+      "userId": "b6b4"
+    },
+    {
+      "id": "d63d",
+      "title": "1111",
+      "category": "aaaa",
+      "description": "11111",
+      "priority": "baja",
+      "date": "2026-02-03",
+      "userId": "b6b4"
+    },
+    {
+      "id": "4e91",
+      "title": "aaaaaaaaa",
+      "category": "aaaaaaaaaa",
+      "description": "aaaaaaaaaaaaaa",
+      "priority": "baja",
+      "date": "2026-02-04",
+      "userId": "b6b4"
+    },
+    {
+      "id": "b2ba",
+      "title": "python",
+      "category": "tech",
+      "status": "pendiente",
+      "description": "dadad",
+      "priority": "baja",
+      "date": "2026-02-05",
+      "userId": "b6b4"
+    },
+    {
+      "id": "554a",
+      "title": "1111",
+      "category": "11111",
+      "description": "11111",
+      "priority": "baja",
+      "date": "2026-02-04",
+      "userId": "cd9l"
+    },
+    {
+      "id": "4e72",
+      "title": "c++",
+      "category": "tech",
+      "description": "estuisar c++",
+      "priority": "baja",
+      "date": "2026-02-20",
+      "userId": "cd9l"
+    },
+    {
+      "id": "315a",
+      "title": "5555555",
+      "category": "555555",
+      "description": "55555",
+      "priority": "baja",
+      "date": "2026-02-21",
+      "userId": "cd9l",
+      "createdBy": "user"
+    },
+    {
+      "id": "84d1",
+      "title": "holholaholahola",
+      "category": "wwwwww",
+      "description": "kmwdnwinruberljybgueyrbguyberkguhbekrjhbg",
+      "priority": "baja",
+      "date": "2026-02-26",
+      "userId": "cd9l",
+      "createdBy": "admin"
+    }
+  ]
+}
